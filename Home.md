@@ -1,1 +1,1 @@
-- [Proposals](proposals/11-2017-tristan.md)
+- [Proposals](11-2017-tristan)
