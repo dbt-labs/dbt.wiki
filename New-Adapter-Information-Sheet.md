@@ -2,8 +2,9 @@
 
 The following questions are intended to provide information about a warehouse, for use in building a new dbt adapter. Different data warehouses have pretty different semantics, so some of these questions may be more applicable than others. Where possible, please provide as much detail as possible!
 
-Please copy this questionnaire to a [GitHub gist](https://gist.github.com/), then post your writeup in the issue that tracks support for the warehouse in question. If the issue does not already exist, please create it first :)
+Please copy this questionnaire to a [GitHub gist](https://gist.github.com/), then fill out answers to the questions to the best of your ability. Where you're done, please post a link to the public gist in the relevant issue. If the issue does not already exist, please create it first.
 
+### Questions
 1. What options are there for connecting to the warehouse? Eg: ODBC, a python module, etc
 
 2. Is there a consensus around which of the options in #1 is the most featureful/best supported/most mature/etc option?
